@@ -14,7 +14,7 @@ source:
   sha256: b83b81c05b2aa9552ed0a8d5a5d1c23f6e5526c2cae1478846718bd1fa35433a
 
 build:
-  number: 0
+  number: 1
   skip: match(python, "<3.11")
 
 requirements:
